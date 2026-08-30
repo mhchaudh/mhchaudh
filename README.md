@@ -10,7 +10,7 @@ These repositories represent my growth as a developer and researcher, showcasing
 ## 🧠 Table of Contents
 - [Projects](#projects)
 - [Contact](#contact)
-- [License](#license)
+
 
 ---
 
@@ -70,13 +70,5 @@ I’m always open to new opportunities, collaborations, or discussions about AI,
 
 ---
 
-## ⚖️ License
-
-All repositories and code are protected under copyright.  
-Unauthorized copying, distribution, or modification is prohibited.  
-Please reach out if you wish to use or collaborate on any project.
-
----
-
 ⭐ **Thank you for visiting my GitHub!**  
-Feel free to explore my work, leave feedback, or connect with me — I’m always excited to learn, build, and innovate.
+Feel free to explore my work, leave feedback, or connect with me. I’m always excited to learn, build, and innovate.
