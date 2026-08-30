@@ -1,6 +1,6 @@
 # 👋 Welcome to My GitHub Page
 
-Hi, I’m **Mohammed Hassan Chaudhary**, a BSc Computer Science student at the **University of Alberta**.  
+Hi, I’m **Mohammed Hassan Chaudhary**, a Computer Science graduate from the **University of Alberta**.
 Here you’ll find a collection of my software, AI, and research projects — ranging from web apps and AI models to systems-level work integrating hardware and software.
 
 These repositories represent my growth as a developer and researcher, showcasing my skills in full-stack development, artificial intelligence, computer vision, and secure systems design.
