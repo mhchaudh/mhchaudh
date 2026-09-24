@@ -1,74 +1,82 @@
-# 👋 Welcome to My GitHub Page
+# Hi, I'm Hassan Chaudhary 
 
-Hi, I’m **Mohammed Hassan Chaudhary**, a Computer Science graduate from the **University of Alberta**.
-Here you’ll find a collection of my software, AI, and research projects, ranging from web apps and AI models to systems-level work integrating hardware and software.
+I'm a Computer Science graduate from the University of Alberta interested in building practical software across full-stack development, artificial intelligence, computer vision, and mobile applications.
 
-These repositories represent my growth as a developer and researcher, showcasing my skills in full-stack development, artificial intelligence, computer vision, and secure systems design.
+I enjoy turning ideas into working products, learning new technologies, and working across the stack from designing user interfaces to building backend systems, databases, and application logic.
 
----
+## Tech Stack
 
-## 🧠 Table of Contents
-- [Projects](#projects)
-- [Contact](#contact)
+**Languages**
 
+`Python` `Java` `JavaScript` `TypeScript` `C` `C++` `C#` `Bash`
 
----
+**Frameworks & Tools**
 
-## 🚀 Projects
+`React` `Next.js` `Node.js` `Flask` `Django` `TensorFlow` `OpenCV` `Tailwind CSS` `Clerk` `Convex`
 
-### 1. **ECG Scan**
-- **Description:** Developed a secure web application for capturing ECG images, extracting waveforms on-device, and transmitting data for analysis — adhering to medical data privacy standards. Integrated server-side algorithms to match ECG patterns against a database and visualize diagnostic outcomes.
-- **Technologies Used:** Python (Flask/Django), HTML, CSS, JavaScript, SQL
-- **Link to Repository:** [ECG Scan Repository](https://github.com/mhchaudh/ECGScan)
+**Databases & Infrastructure**
 
----
+`PostgreSQL` `MySQL` `MongoDB` `SQLite` `Firebase` `Docker` `Git` `Linux`
 
+## Some Of My Featured Projects
 
-### 2. **KIT App**
-- **Description:** An Android app designed for efficient storage and tracking of items, offering dynamic categorization, secure data backup, and intuitive navigation. Implements both frontend and backend logic for a complete user experience.
-- **Technologies Used:** Java, Android Studio, SQLite
-- **Link to Repository:** [KIT App Repository ](https://github.com/mhchaudh/KIT-App)
+### OneList
 
----
+A productivity application designed around keeping tasks, notes, and ideas organized in one place with a simple and focused workflow.
 
-### 3. **Emotion Recognition**
-- **Description:** Built a facial emotion recognition system using deep learning. The model analyzes real-time webcam feeds to detect faces and classify emotions such as happiness, sadness, and anger using CNNs trained on the FER2013 dataset.
-- **Technologies Used:** Python, TensorFlow/Keras, OpenCV, NumPy
-- **Link to Repository:** [Emotion Recognition Repository](https://github.com/mhchaudh/Emotion-Recognition)
+**Tech:** TypeScript, React, Vite, Tailwind CSS, Clerk, Convex
+
+[View Repository](https://github.com/mhchaudh/OneList)
 
 ---
 
-### 4. **Knightfall**
-- **Description:** A React + Vite chess puzzle application focused on knight movement challenges. Combines `chess.js` for logic, `react-chessboard` for interaction, and a lightweight AI helper for move suggestions with clean UI animations.
-- **Technologies Used:** React, Vite, Tailwind CSS, chess.js, framer-motion
-- **Link to Repository:** [Knightfall Repository](https://github.com/mhchaudh/knightfall)
+### Notely
+
+A workspace for organizing ideas, taking notes, and managing projects. Notely uses authentication and real-time synchronization to keep your canvases available across devices.
+
+**Tech:** Next.js, React, TypeScript, Tailwind CSS, Clerk, Convex, BlockNote, EdgeStore
+
+[View Repository](https://github.com/mhchaudh/Notely)
 
 ---
 
-### 5. **PassShield**
-- **Description:** A password security analysis web app that evaluates password strength, entropy, and common-password matches while estimating time-to-crack. Built with a React frontend and Flask backend for responsive and secure analysis.
-- **Technologies Used:** React, Flask, Python, JavaScript
-- **Link to Repository:** [PassShield Repository](https://github.com/mhchaudh/PassShield)
+### ECG Scan
+
+A web application for capturing, processing, and analyzing electrocardiogram (ECG) images. It extracts ECG waveform data and compares patterns against stored medical data to provide diagnostic insights.
+
+**Tech:** React, JavaScript, Python, Flask, Django, PostgreSQL
+
+[View Repository](https://github.com/mhchaudh/ECG-Scan)
 
 ---
 
+### Emotion Recognition System
 
-### 6. **ATM System**
-- **Description:** A simple Python console application built in high school that connects to MySQL for persistent banking operations like deposits, withdrawals, and balance checks. Demonstrates early understanding of database integration and backend logic.
-- **Technologies Used:** Python, MySQL
-- **Link to Repository:** [ATM System Repository](https://github.com/mhchaudh/Atm-system)
+A computer vision project that detects faces and classifies emotions in real time using deep learning. The system processes webcam input and recognizes expressions such as happiness, sadness, anger, surprise, and neutral.
 
+**Tech:** Python, TensorFlow, Keras, OpenCV, NumPy, FER2013
 
-
-## 📬 Contact
-
-I’m always open to new opportunities, collaborations, or discussions about AI, full-stack development, or system design.
-
-- **Email:** mhchaudhary05@gmail.com 
-- **LinkedIn:** [Mohammed Hassan Chaudhary](https://www.linkedin.com/in/mhchaudhary05/)  
-- **GitHub:** [@mhchaudh](https://github.com/mhchaudh)
+[View Repository](https://github.com/mhchaudh/Emotion-Recognition)
 
 ---
 
-⭐ **Thank you for visiting my GitHub!**  
-Feel free to explore my work, leave feedback, or connect with me. I’m always excited to learn, build, and innovate.
+### KIT App
+
+An Android application for storing, categorizing, and tracking personal items. It uses Firebase for authentication, cloud storage, and data synchronization.
+
+**Tech:** Java, Android Studio, Firebase, Firebase Authentication, Firebase Cloud Storage
+
+[View Repository](https://github.com/mhchaudh/KIT-App)
+
+
+
+## Connect With Me
+
+* **Portfolio:** [mhchaudh.app](https://www.mhchaudh.app/)
+* **LinkedIn:** [Mohammed Hassan Chaudhary](https://www.linkedin.com/in/mhchaudhary05/)
+* **Email:** [mhchaudhary05@gmail.com](mailto:mhchaudhary05@gmail.com)
+* **GitHub:** [@mhchaudh](https://github.com/mhchaudh)
+
+---
+
+Thanks for visiting! Feel free to explore my projects or reach out if you'd like to connect.
