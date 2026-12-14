@@ -8,9 +8,9 @@
   <a href="mailto:mhchaudhary05@gmail.com"><strong>Email</strong></a>
 </p>
 
-I'm a software developer in Edmonton and a computer science graduate from the University of Alberta. I like learning a little about everything, especially how everyday things work. I'm also a big sports fan, as you might guess from the Formula 1 car below.
+I'm a software developer in Edmonton and a computer science graduate from the University of Alberta. I like learning a little about everything, especially how everyday things work. I'm also a big sports fan.
 
-The satellite above the Walterdale Bridge is a nod to my time at **AlbertaSat**. I wrote C++ flight software for a CubeSat and used Python to simulate its hardware. At **Outlier**, I wrote reference solutions to programming problems and reviewed model-generated code for bugs.
+At **AlbertaSat** I wrote C++ flight software for a CubeSat and used Python to simulate its hardware. At **Outlier**, I wrote reference solutions to programming problems and reviewed model-generated code for bugs.
 
 My favourite part of a project is the stretch between a rough idea and the first working version. I usually start by mapping things out on a board, breaking the work into smaller pieces and deciding what to build first.
 
