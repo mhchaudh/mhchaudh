@@ -8,9 +8,11 @@
   <a href="mailto:mhchaudhary05@gmail.com"><strong>Email</strong></a>
 </p>
 
-I'm a software developer in Edmonton and a computer science graduate of the University of Alberta. At AlbertaSat, I wrote C++ flight software for a CubeSat and used Python to simulate its hardware.
+I'm a software developer in Edmonton and a computer science graduate from the University of Alberta. I like learning a little about everything, especially how everyday things work. I'm also a big sports fan, as you might guess from the Formula 1 car below.
 
-At Outlier, I wrote reference solutions to programming problems and reviewed model-generated code for bugs.
+The satellite above the Walterdale Bridge is a nod to my time at **AlbertaSat**. I wrote C++ flight software for a CubeSat and used Python to simulate its hardware. At **Outlier**, I wrote reference solutions to programming problems and reviewed model-generated code for bugs.
+
+My favourite part of a project is the stretch between a rough idea and the first working version. I usually start by mapping things out on a board, breaking the work into smaller pieces and deciding what to build first.
 
 ## Projects
 
@@ -20,11 +22,11 @@ At Outlier, I wrote reference solutions to programming problems and reviewed mod
       <a href="https://github.com/mhchaudh/Apex"><img src="readme-assets/apex.svg" alt="APEX" width="100%"></a>
     </td>
     <td width="71%" valign="middle">
-      <strong><a href="https://github.com/mhchaudh/Apex">APEX</a></strong> &nbsp; · &nbsp; <a href="https://apex-dusky-five.vercel.app/">Live site</a>
+      <strong><a href="https://github.com/mhchaudh/Apex">APEX</a></strong> &nbsp;·&nbsp; <a href="https://apex-dusky-five.vercel.app/">Live site</a>
       <br>
-      A Formula 1 race centre with weekend schedules, championship standings, tyre strategy and lap telemetry.
+      A Formula 1 race centre with schedules, standings and session results. You can follow a driver's tyre strategy through a race or compare speed and braking on two laps.
       <br>
-      <sub><code>Next.js</code> <code>PostgreSQL</code> <code>Gemini</code></sub>
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Drizzle&nbsp;ORM</code> <code>Recharts</code> <code>Gemini</code> <code>Vercel&nbsp;Cron</code>
     </td>
   </tr>
   <tr>
@@ -32,11 +34,11 @@ At Outlier, I wrote reference solutions to programming problems and reviewed mod
       <a href="https://github.com/mhchaudh/CareerTrack"><img src="readme-assets/careertrack.svg" alt="CareerTrack" width="100%"></a>
     </td>
     <td width="71%" valign="middle">
-      <strong><a href="https://github.com/mhchaudh/CareerTrack">CareerTrack</a></strong> &nbsp; · &nbsp; <a href="https://careertrack-83q8.onrender.com/#/demo/board">Demo</a>
+      <strong><a href="https://github.com/mhchaudh/CareerTrack">CareerTrack</a></strong> &nbsp;·&nbsp; <a href="https://careertrack-83q8.onrender.com/#/demo/board">Demo</a>
       <br>
-      A job application tracker with a Kanban board, interview scheduling, follow-ups and response analytics.
+      I built this to keep track of job applications, including which résumé I sent and when to follow up. The board groups applications by stage, and the charts show response times and outcomes.
       <br>
-      <sub><code>C++20</code> <code>React</code> <code>PostgreSQL</code></sub>
+      <code>C++20</code> <code>Drogon</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Recharts</code> <code>Docker</code> <code>Render</code>
     </td>
   </tr>
   <tr>
@@ -44,11 +46,11 @@ At Outlier, I wrote reference solutions to programming problems and reviewed mod
       <a href="https://github.com/mhchaudh/ECG-Scan"><img src="readme-assets/ecg-scan.svg" alt="ECG Scan" width="100%"></a>
     </td>
     <td width="71%" valign="middle">
-      <strong><a href="https://github.com/mhchaudh/ECG-Scan">ECG Scan</a></strong> &nbsp; · &nbsp; <a href="https://github.com/mhchaudh/ECG-Scan/blob/main/docs/softwareDesign.md">Design</a>
+      <strong><a href="https://github.com/mhchaudh/ECG-Scan">ECG Scan</a></strong>
       <br>
-      Our capstone for the Department of Medicine converts photos of paper ECGs into digital waveforms and keeps a history of scans.
+      Our capstone for the University of Alberta's Department of Medicine turns photos of paper ECGs into digital waveforms. The app locates each lead, traces the signal and lets you compare scans side by side.
       <br>
-      <sub><code>Python</code> <code>OpenCV</code> <code>React</code></sub>
+      <code>Python</code> <code>JavaScript</code> <code>React</code> <code>Flask</code> <code>OpenCV</code> <code>NumPy</code> <code>YOLOv7</code> <code>WFDB</code> <code>IndexedDB</code> <code>Selenium</code>
     </td>
   </tr>
   <tr>
@@ -56,11 +58,11 @@ At Outlier, I wrote reference solutions to programming problems and reviewed mod
       <a href="https://github.com/mhchaudh/KIT-App"><img src="readme-assets/kit-app.svg" alt="KIT" width="100%"></a>
     </td>
     <td width="71%" valign="middle">
-      <strong><a href="https://github.com/mhchaudh/KIT-App">KIT</a></strong> &nbsp; · &nbsp; <a href="https://appetize.io/app/b_slap62sbjl4o4ifhymgyjn3lbu">Emulator</a>
+      <strong><a href="https://github.com/mhchaudh/KIT-App">KIT</a></strong> &nbsp;·&nbsp; <a href="https://appetize.io/app/b_slap62sbjl4o4ifhymgyjn3lbu">Emulator</a>
       <br>
-      An Android inventory app that tracks item values, photos and tags, with barcode scanning for data entry.
+      An Android inventory app for cataloguing belongings with photos, tags and values. I worked on the camera and barcode scanner, which fills in item details for known codes.
       <br>
-      <sub><code>Java</code> <code>CameraX</code> <code>Firestore</code></sub>
+      <code>Java</code> <code>Android</code> <code>CameraX</code> <code>ML&nbsp;Kit</code> <code>Firebase&nbsp;Auth</code> <code>Cloud&nbsp;Firestore</code>
     </td>
   </tr>
   <tr>
@@ -68,11 +70,11 @@ At Outlier, I wrote reference solutions to programming problems and reviewed mod
       <a href="https://github.com/mhchaudh/Notely"><img src="readme-assets/notely.svg" alt="Notely" width="100%"></a>
     </td>
     <td width="71%" valign="middle">
-      <strong><a href="https://github.com/mhchaudh/Notely">Notely</a></strong> &nbsp; · &nbsp; <a href="https://notely-rho-three.vercel.app/">Live site</a>
+      <strong><a href="https://github.com/mhchaudh/Notely">Notely</a></strong> &nbsp;·&nbsp; <a href="https://notely-rho-three.vercel.app/">Live site</a>
       <br>
-      A block editor for nested notes, with page search, synced drafts and read-only publishing.
+      A notebook with a block editor, nested pages and search. Drafts sync across devices, and you can publish one page as a read-only link while keeping the rest of the notebook private.
       <br>
-      <sub><code>Next.js</code> <code>BlockNote</code> <code>Convex</code></sub>
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>BlockNote</code> <code>Convex</code> <code>Clerk</code> <code>EdgeStore</code> <code>Tailwind&nbsp;CSS</code>
     </td>
   </tr>
   <tr>
@@ -80,11 +82,11 @@ At Outlier, I wrote reference solutions to programming problems and reviewed mod
       <a href="https://github.com/mhchaudh/OneList"><img src="readme-assets/onelist.svg" alt="OneList" width="100%"></a>
     </td>
     <td width="71%" valign="middle">
-      <strong><a href="https://github.com/mhchaudh/OneList">OneList</a></strong> &nbsp; · &nbsp; <a href="https://one-list-delta.vercel.app/todos">Live site</a>
+      <strong><a href="https://github.com/mhchaudh/OneList">OneList</a></strong> &nbsp;·&nbsp; <a href="https://one-list-delta.vercel.app/todos">Live site</a>
       <br>
-      A to-do list that saves tasks in the browser and moves them to a synced account on sign-in.
+      A single to-do list that works before you create an account. Tasks stay in your browser until you sign in, then move to Convex so you can pick up the same list on another device.
       <br>
-      <sub><code>TypeScript</code> <code>Convex</code> <code>Clerk</code></sub>
+      <code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Convex</code> <code>Clerk</code> <code>Tailwind&nbsp;CSS</code>
     </td>
   </tr>
   <tr>
@@ -92,11 +94,11 @@ At Outlier, I wrote reference solutions to programming problems and reviewed mod
       <a href="https://github.com/mhchaudh/Emotion-Recognition"><img src="readme-assets/emotion-recognition.svg" alt="Emotion Recognition" width="100%"></a>
     </td>
     <td width="71%" valign="middle">
-      <strong><a href="https://github.com/mhchaudh/Emotion-Recognition">Emotion Recognition</a></strong> &nbsp; · &nbsp; <a href="https://github.com/mhchaudh/Emotion-Recognition/blob/main/train_model.py">Training</a>
+      <strong><a href="https://github.com/mhchaudh/Emotion-Recognition">Emotion Recognition</a></strong>
       <br>
-      A webcam classifier that tracks faces across frames and predicts seven facial expressions using a model trained on FER2013.
+      I trained a neural network on FER2013 to classify seven facial expressions. The webcam app tracks each face separately and averages recent predictions to keep the labels from flickering.
       <br>
-      <sub><code>Python</code> <code>TensorFlow</code> <code>OpenCV</code></sub>
+      <code>Python</code> <code>TensorFlow</code> <code>Keras</code> <code>OpenCV</code> <code>NumPy</code> <code>FER2013</code>
     </td>
   </tr>
 </table>
