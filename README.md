@@ -1,82 +1,74 @@
-# Hi, I'm Hassan Chaudhary 
+<img src="./assets/header.svg" alt="Hassan Chaudhary — Software developer" width="100%">
 
-I'm a Computer Science graduate from the University of Alberta interested in building practical software across full-stack development, artificial intelligence, computer vision, and mobile applications.
+[Portfolio](https://www.mhchaudh.app/) / [LinkedIn](https://www.linkedin.com/in/mhchaudhary05/) / [Email](mailto:mhchaudhary05@gmail.com)
 
-I enjoy turning ideas into working products, learning new technologies, and working across the stack from designing user interfaces to building backend systems, databases, and application logic.
+I'm a computer science graduate from the University of Alberta. I work across backend systems, web applications and applied machine learning, with experience in CubeSat flight software and ECG digitization.
 
-## Tech Stack
+## Selected work
 
-**Languages**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Python` `Java` `JavaScript` `TypeScript` `C` `C++` `C#` `Bash`
+### [01 / CareerTrack](https://github.com/mhchaudh/CareerTrack)
+Job application tracker with a C++20 backend, 30 REST API operations and PostgreSQL row-level security.
 
-**Frameworks & Tools**
+`C++` `Drogon` `React` `PostgreSQL`
 
-`React` `Next.js` `Node.js` `Flask` `Django` `TensorFlow` `OpenCV` `Tailwind CSS` `Clerk` `Convex`
+[Live demo](https://careertrack-83q8.onrender.com)
 
-**Databases & Infrastructure**
+</td>
+<td width="50%" valign="top">
 
-`PostgreSQL` `MySQL` `MongoDB` `SQLite` `Firebase` `Docker` `Git` `Linux`
+### [02 / APEX](https://github.com/mhchaudh/Apex)
+Formula 1 race centre with historical telemetry, championship analytics and a data-backed Gemini assistant.
 
-## Some Of My Featured Projects
+`Next.js` `TypeScript` `PostgreSQL`
 
-### OneList
+[Live site](https://apex-dusky-five.vercel.app/)
 
-A productivity application designed around keeping tasks, notes, and ideas organized in one place with a simple and focused workflow.
+</td>
+</tr>
+<tr>
+<td valign="top">
 
-**Tech:** TypeScript, React, Vite, Tailwind CSS, Clerk, Convex
+### [03 / ECG Scan](https://github.com/mhchaudh/ECG-Scan)
+University of Alberta medicine capstone for converting ECG images into digital waveform records.
 
-[View Repository](https://github.com/mhchaudh/OneList)
+`Python` `OpenCV` `YOLOv7` `React`
 
----
+</td>
+<td valign="top">
 
-### Notely
+### [04 / KIT App](https://github.com/mhchaudh/KIT-App)
+Native Android inventory manager with barcode scanning and real-time Firestore synchronization.
 
-A workspace for organizing ideas, taking notes, and managing projects. Notely uses authentication and real-time synchronization to keep your canvases available across devices.
+`Java` `Android` `Firebase` `ML Kit`
 
-**Tech:** Next.js, React, TypeScript, Tailwind CSS, Clerk, Convex, BlockNote, EdgeStore
+</td>
+</tr>
+</table>
 
-[View Repository](https://github.com/mhchaudh/Notely)
+| Other projects | Description |
+| :--- | :--- |
+| [OneList](https://github.com/mhchaudh/OneList) | A minimal task list with local guest mode and account synchronization. |
+| [Notely](https://github.com/mhchaudh/Notely) | A block-based notes workspace with nested pages and publishing. |
+| [Emotion Recognition](https://github.com/mhchaudh/Emotion-Recognition) | Webcam-based facial expression classification using a convolutional neural network. |
 
----
+## Experience
 
-### ECG Scan
+| Organization | Work |
+| :--- | :--- |
+| Outlier | LLM code evaluation, reference implementations and technical rubrics |
+| University of Alberta, Department of Medicine | Full-stack ECG digitization; Scrum Master for a seven-person team |
+| AlbertaSat | C++ CubeSat flight software, telemetry and hardware simulation |
 
-A web application for capturing, processing, and analyzing electrocardiogram (ECG) images. It extracts ECG waveform data and compares patterns against stored medical data to provide diagnostic insights.
+## Toolbox
 
-**Tech:** React, JavaScript, Python, Flask, Django, PostgreSQL
+**Languages** — C++, Python, Java, TypeScript, JavaScript, SQL, C
 
-[View Repository](https://github.com/mhchaudh/ECG-Scan)
+**Web & backend** — React, Next.js, Drogon, Flask, Django, Node.js
 
----
+**Data & infrastructure** — PostgreSQL, Firebase, Convex, Docker, Linux, Git
 
-### Emotion Recognition System
-
-A computer vision project that detects faces and classifies emotions in real time using deep learning. The system processes webcam input and recognizes expressions such as happiness, sadness, anger, surprise, and neutral.
-
-**Tech:** Python, TensorFlow, Keras, OpenCV, NumPy, FER2013
-
-[View Repository](https://github.com/mhchaudh/Emotion-Recognition)
-
----
-
-### KIT App
-
-An Android application for storing, categorizing, and tracking personal items. It uses Firebase for authentication, cloud storage, and data synchronization.
-
-**Tech:** Java, Android Studio, Firebase, Firebase Authentication, Firebase Cloud Storage
-
-[View Repository](https://github.com/mhchaudh/KIT-App)
-
-
-
-## Connect With Me
-
-* **Portfolio:** [mhchaudh.app](https://www.mhchaudh.app/)
-* **LinkedIn:** [Mohammed Hassan Chaudhary](https://www.linkedin.com/in/mhchaudhary05/)
-* **Email:** [mhchaudhary05@gmail.com](mailto:mhchaudhary05@gmail.com)
-* **GitHub:** [@mhchaudh](https://github.com/mhchaudh)
-
----
-
-Thanks for visiting! Feel free to explore my projects or reach out if you'd like to connect.
+**Computer vision** — TensorFlow, OpenCV, YOLOv7
